@@ -139,6 +139,8 @@ p {
 
 #header .header {
     min-height: 8vh;
+    padding-top: var(--spacing-sm); /* slim bar, so it does not cover section titles */
+    padding-bottom: var(--spacing-sm);
     background-color: var(--header-bg-default); /* Dark default header background */
     transition: var(--transition-speed) var(--transition-easing) background-color, box-shadow;
 }
@@ -157,6 +159,10 @@ p {
     height: 100%;
     max-width: 1300px;
     padding: 0 var(--spacing-sm);
+}
+
+#header .brand h1 {
+    font-size: 2.2rem; /* one line on phones */
 }
 
 #header .nav-list ul {
@@ -357,6 +363,13 @@ p {
     animation-delay: 2.5s;
 }
 
+#hero .tagline {
+    max-width: 560px;
+    margin-top: var(--spacing-md);
+    font-size: 1.8rem;
+    font-weight: 400;
+}
+
 /* End Hero Section */
 
 /* Projects section */
@@ -430,7 +443,7 @@ p {
     font-weight: 500;
     margin-top: var(--spacing-xs);
     margin-bottom: var(--spacing-sm);
-    color: var(--primary-color);
+    color: var(--light-text-color);
     padding: 3px 8px;
     border: 1px solid var(--primary-color);
     border-radius: 5px;
@@ -465,6 +478,27 @@ p {
     margin-left: -1em;
 }
 
+#projects .project-info li a {
+    color: var(--heading-color);
+    text-decoration: underline;
+    text-decoration-color: var(--primary-color);
+}
+
+#projects .project-links a {
+    color: var(--heading-color);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: var(--primary-color);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    margin-right: var(--spacing-md);
+    display: inline-block;
+}
+
+#projects .project-links a:hover {
+    text-decoration-color: var(--heading-color);
+}
+
 #projects .project-img {
     flex-basis: 50%;
     height: 250px;
@@ -489,6 +523,21 @@ p {
 
 #projects .project-item:hover .project-img img {
     transform: scale(1.15);
+}
+
+/* A chart has to be read, so it is never cropped, dimmed or zoomed */
+#projects .project-img.chart {
+    background-color: var(--body-bg-color);
+}
+
+#projects .project-img.chart:after {
+    display: none;
+}
+
+#projects .project-img.chart img,
+#projects .project-item:hover .project-img.chart img {
+    object-fit: contain;
+    transform: none;
 }
 /* End Projects section */
 
@@ -736,6 +785,10 @@ p {
         font-size: 5rem;
     }
 
+    #header .brand h1 {
+        font-size: var(--font-size-h1);
+    }
+
     /* Hero */
     #hero h1 {
         font-size: 6rem;
@@ -754,17 +807,24 @@ p {
     }
 
     #projects .project-item {
-        height: 350px;
+        min-height: 350px;
+        align-items: stretch;
         border-radius: 10px;
     }
 
     #projects .all-projects .project-info {
-        height: 100%;
-        padding: var(--spacing-xl);
+        height: auto;
+        padding: 40px var(--spacing-xl);
     }
 
     #projects .all-projects .project-img {
-        height: 100%;
+        height: auto;
+    }
+
+    #projects .all-projects .project-img img {
+        position: absolute;
+        top: 0;
+        left: 0;
     }
 
     #projects .project-info h1 {
@@ -954,6 +1014,10 @@ p {
 
     #about .col-right p {
         font-size: 1.8rem;
+    }
+
+    #about .col-right .cta {
+        margin-bottom: var(--spacing-xl);
     }
     /* End About */
 
