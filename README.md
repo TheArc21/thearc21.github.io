@@ -10,6 +10,7 @@ I'm a supply chain analyst in Dallas, TX. I work on inventory, demand planning, 
 
 | Project | Tools | Links |
 |---|---|---|
+| Attach-Rate Supply-Demand Planning Model | Excel, Python (openpyxl) | [Folder](./projects/attach-rate-planning-model/), [Workbook](./projects/attach-rate-planning-model/attach-rate-planning-model.xlsx) |
 | Logistics MCP: NLP-to-SQL Supply Chain Analytics | Python, SQL (SQLite), Claude API, FastMCP | [GitHub](https://github.com/TheArc21/logistics-mcp) |
 | Instacart Market Basket Analysis | Tableau | [Tableau Public](https://public.tableau.com/app/profile/soham.ambekar/viz/InstacartMarketBasketAnalysis_17107967290970/Story-Instacart), [GitHub](https://github.com/TheArc21/Instacart-market-basket-analysis) |
 | Natural Disasters Impacting Refineries | Tableau | [Tableau Public](https://public.tableau.com/app/profile/soham.ambekar/viz/NaturalDisastersinUSAandeffectsonExxonmobilRefining/Story1), [GitHub](https://github.com/TheArc21/Multi-Maps-Tableau) |
